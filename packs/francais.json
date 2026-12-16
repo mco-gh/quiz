@@ -1,0 +1,3665 @@
+[
+ {
+  "id": "francais-litterature-francaise-facile",
+  "title": "Littérature française : facile",
+  "emoji": "📚",
+  "topic": "Littérature française",
+  "difficulty": "easy",
+  "lang": "fr",
+  "updated": 1797444396825,
+  "questions": [
+   {
+    "q": "Qui a écrit « Les Misérables » ?",
+    "a": [
+     "Émile Zola",
+     "Victor Hugo",
+     "Gustave Flaubert",
+     "Honoré de Balzac"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Qui est l’auteur du « Petit Prince » ?",
+    "a": [
+     "Jacques Prévert",
+     "Marcel Pagnol",
+     "Antoine de Saint-Exupéry",
+     "Jules Verne"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Qui a écrit la fable « Le Corbeau et le Renard » en vers français ?",
+    "a": [
+     "Charles Perrault",
+     "Molière",
+     "Jean Racine",
+     "Jean de La Fontaine"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Qui a écrit « Vingt mille lieues sous les mers » ?",
+    "a": [
+     "Victor Hugo",
+     "Alexandre Dumas",
+     "Jules Verne",
+     "Guy de Maupassant"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Quel héros rejoint Athos, Porthos et Aramis dans « Les Trois Mousquetaires » ?",
+    "a": [
+     "Lagardère",
+     "Cyrano",
+     "Rochefort",
+     "D’Artagnan"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Quelle pièce de Molière met en scène Harpagon ?",
+    "a": [
+     "Le Malade imaginaire",
+     "L’Avare",
+     "Tartuffe",
+     "Dom Juan"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Qui a écrit « L’Étranger » ?",
+    "a": [
+     "Albert Camus",
+     "Jean-Paul Sartre",
+     "Boris Vian",
+     "André Malraux"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Quel personnage d’Edmond Rostand est célèbre pour son grand nez ?",
+    "a": [
+     "Chantecler",
+     "Scapin",
+     "Figaro",
+     "Cyrano de Bergerac"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Dans « Notre-Dame de Paris », quel est le métier de Quasimodo ?",
+    "a": [
+     "Sonneur de cloches",
+     "Boulanger",
+     "Geôlier",
+     "Forgeron"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Quel gentleman cambrioleur a été créé par Maurice Leblanc ?",
+    "a": [
+     "Vidocq",
+     "Arsène Lupin",
+     "Rocambole",
+     "Fantômas"
+    ],
+    "c": 1
+   }
+  ]
+ },
+ {
+  "id": "francais-litterature-francaise-moyen",
+  "title": "Littérature française : moyen",
+  "emoji": "📚",
+  "topic": "Littérature française",
+  "difficulty": "medium",
+  "lang": "fr",
+  "updated": 1797444396826,
+  "questions": [
+   {
+    "q": "Quel roman de Zola raconte une grève de mineurs dans le Nord ?",
+    "a": [
+     "La Bête humaine",
+     "Germinal",
+     "L’Assommoir",
+     "Nana"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Qui a écrit « Les Fleurs du mal » ?",
+    "a": [
+     "Charles Baudelaire",
+     "Stéphane Mallarmé",
+     "Paul Verlaine",
+     "Arthur Rimbaud"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Quel écrivain a refusé le prix Nobel de littérature en 1964 ?",
+    "a": [
+     "Albert Camus",
+     "François Mauriac",
+     "Jean-Paul Sartre",
+     "André Gide"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Qui a écrit « Le Deuxième Sexe » ?",
+    "a": [
+     "Simone Weil",
+     "Colette",
+     "Marguerite Duras",
+     "Simone de Beauvoir"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Qui est le héros du roman « Le Rouge et le Noir » ?",
+    "a": [
+     "Julien Sorel",
+     "Eugène de Rastignac",
+     "Fabrice del Dongo",
+     "Lucien Leuwen"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Quelle pâtisserie réveille les souvenirs du narrateur chez Proust ?",
+    "a": [
+     "Un éclair",
+     "Une madeleine",
+     "Un financier",
+     "Une brioche"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Quel est le vrai nom de Voltaire ?",
+    "a": [
+     "Henri Beyle",
+     "Jean-Baptiste Poquelin",
+     "François-Marie Arouet",
+     "Charles-Louis de Secondat"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Qui a écrit « Bel-Ami » ?",
+    "a": [
+     "Guy de Maupassant",
+     "Gustave Flaubert",
+     "Alphonse Daudet",
+     "Honoré de Balzac"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Quelle autrice reçoit le prix Goncourt en 1984 pour « L’Amant » ?",
+    "a": [
+     "Marguerite Yourcenar",
+     "Nathalie Sarraute",
+     "Françoise Sagan",
+     "Marguerite Duras"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Qui a écrit le poème « Le Dormeur du val » ?",
+    "a": [
+     "Guillaume Apollinaire",
+     "Paul Verlaine",
+     "Victor Hugo",
+     "Arthur Rimbaud"
+    ],
+    "c": 3
+   }
+  ]
+ },
+ {
+  "id": "francais-litterature-francaise-difficile",
+  "title": "Littérature française : difficile",
+  "emoji": "📚",
+  "topic": "Littérature française",
+  "difficulty": "hard",
+  "lang": "fr",
+  "updated": 1797444396826,
+  "questions": [
+   {
+    "q": "Quel écrivain a reçu deux fois le prix Goncourt, dont une sous le nom d’Émile Ajar ?",
+    "a": [
+     "Michel Tournier",
+     "Patrick Modiano",
+     "Romain Gary",
+     "Georges Perec"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Quel roman de Georges Perec est écrit sans la lettre « e » ?",
+    "a": [
+     "La Disparition",
+     "La Vie mode d’emploi",
+     "Les Choses",
+     "W ou le Souvenir d’enfance"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Quelle est la première femme élue à l’Académie française, en 1980 ?",
+    "a": [
+     "Assia Djebar",
+     "Marguerite Yourcenar",
+     "Jacqueline de Romilly",
+     "Hélène Carrère d’Encausse"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Qui reçoit le tout premier prix Nobel de littérature, en 1901 ?",
+    "a": [
+     "Frédéric Mistral",
+     "Sully Prudhomme",
+     "Romain Rolland",
+     "Anatole France"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Combien de romans compte le cycle des « Rougon-Macquart » de Zola ?",
+    "a": [
+     "20",
+     "25",
+     "16",
+     "12"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Qui a écrit « La Princesse de Clèves » ?",
+    "a": [
+     "Madame de Sévigné",
+     "Madeleine de Scudéry",
+     "Madame de Staël",
+     "Madame de La Fayette"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Qui remporte le prix Goncourt 1932, face au « Voyage au bout de la nuit » de Céline ?",
+    "a": [
+     "Guy Mazeline",
+     "Roger Vercel",
+     "André Malraux",
+     "Henri Fauconnier"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Dans « Les Liaisons dangereuses », quel est le titre de Valmont ?",
+    "a": [
+     "Marquis",
+     "Comte",
+     "Duc",
+     "Vicomte"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Qui a fondé l’Oulipo avec Raymond Queneau en 1960 ?",
+    "a": [
+     "Georges Perec",
+     "Italo Calvino",
+     "François Le Lionnais",
+     "Jacques Roubaud"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Quel auteur refuse le prix Goncourt en 1951 pour « Le Rivage des Syrtes » ?",
+    "a": [
+     "Henri Michaux",
+     "Julien Gracq",
+     "Maurice Blanchot",
+     "Jean Genet"
+    ],
+    "c": 1
+   }
+  ]
+ },
+ {
+  "id": "francais-peinture-et-sculpture-facile",
+  "title": "Peinture et sculpture : facile",
+  "emoji": "🎨",
+  "topic": "Peinture et sculpture",
+  "difficulty": "easy",
+  "lang": "fr",
+  "updated": 1797444396826,
+  "questions": [
+   {
+    "q": "Qui a peint « La Nuit étoilée » en 1889 ?",
+    "a": [
+     "Paul Gauguin",
+     "Paul Cézanne",
+     "Claude Monet",
+     "Vincent van Gogh"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Dans quel musée peut-on voir « La Joconde » ?",
+    "a": [
+     "Le musée d’Orsay",
+     "Le Louvre",
+     "La galerie des Offices",
+     "Le Prado"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Quel sculpteur a créé « Le Penseur » ?",
+    "a": [
+     "Aristide Maillol",
+     "Auguste Bartholdi",
+     "Auguste Rodin",
+     "Michel-Ange"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Quel peintre est célèbre pour ses « Nymphéas » ?",
+    "a": [
+     "Edgar Degas",
+     "Auguste Renoir",
+     "Édouard Manet",
+     "Claude Monet"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Qui a peint « Guernica » ?",
+    "a": [
+     "Pablo Picasso",
+     "Joan Miró",
+     "Francisco de Goya",
+     "Salvador Dalí"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Quel artiste est connu pour ses montres molles ?",
+    "a": [
+     "Henri Matisse",
+     "Salvador Dalí",
+     "Vassily Kandinsky",
+     "René Magritte"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Qui a peint le plafond de la chapelle Sixtine ?",
+    "a": [
+     "Michel-Ange",
+     "Léonard de Vinci",
+     "Raphaël",
+     "Sandro Botticelli"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Qui a peint « Le Cri » ?",
+    "a": [
+     "Vincent van Gogh",
+     "Egon Schiele",
+     "Edvard Munch",
+     "Gustav Klimt"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Quelle marque de soupe Andy Warhol a-t-il rendue célèbre dans l’art ?",
+    "a": [
+     "Campbell",
+     "Knorr",
+     "Maggi",
+     "Heinz"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Quel sculpteur a conçu la statue de la Liberté ?",
+    "a": [
+     "Jean-Baptiste Carpeaux",
+     "Auguste Bartholdi",
+     "Auguste Rodin",
+     "Antoine Bourdelle"
+    ],
+    "c": 1
+   }
+  ]
+ },
+ {
+  "id": "francais-peinture-et-sculpture-moyen",
+  "title": "Peinture et sculpture : moyen",
+  "emoji": "🎨",
+  "topic": "Peinture et sculpture",
+  "difficulty": "medium",
+  "lang": "fr",
+  "updated": 1797444396826,
+  "questions": [
+   {
+    "q": "Qui a peint « La Liberté guidant le peuple » ?",
+    "a": [
+     "Jacques-Louis David",
+     "Eugène Delacroix",
+     "Théodore Géricault",
+     "Jean-Auguste-Dominique Ingres"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Qui a peint « La Jeune Fille à la perle » ?",
+    "a": [
+     "Johannes Vermeer",
+     "Rembrandt",
+     "Frans Hals",
+     "Pierre Paul Rubens"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Quel peintre viennois a réalisé « Le Baiser », couvert de feuilles d’or ?",
+    "a": [
+     "Oskar Kokoschka",
+     "Egon Schiele",
+     "Koloman Moser",
+     "Gustav Klimt"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Quel mouvement doit son nom à un tableau de Monet ?",
+    "a": [
+     "L’impressionnisme",
+     "Le cubisme",
+     "Le symbolisme",
+     "Le fauvisme"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Quel peintre a écrit « Ceci n’est pas une pipe » sur un tableau ?",
+    "a": [
+     "Max Ernst",
+     "Marcel Duchamp",
+     "Paul Delvaux",
+     "René Magritte"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Quelle sculptrice, élève de Rodin, a créé « La Valse » ?",
+    "a": [
+     "Louise Bourgeois",
+     "Germaine Richier",
+     "Camille Claudel",
+     "Berthe Morisot"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Quelle technique Georges Seurat a-t-il rendue célèbre ?",
+    "a": [
+     "Le pointillisme",
+     "Le sfumato",
+     "Le clair-obscur",
+     "Le collage"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Dans quelle ville se trouve le « David » original de Michel-Ange ?",
+    "a": [
+     "Milan",
+     "Rome",
+     "Venise",
+     "Florence"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Qui a peint « Les Ménines » ?",
+    "a": [
+     "Francisco de Goya",
+     "Bartolomé Esteban Murillo",
+     "Diego Vélasquez",
+     "Le Greco"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Quelle artiste a créé les « Nanas », sculptures colorées aux formes généreuses ?",
+    "a": [
+     "Sonia Delaunay",
+     "Niki de Saint Phalle",
+     "Sophie Calle",
+     "Annette Messager"
+    ],
+    "c": 1
+   }
+  ]
+ },
+ {
+  "id": "francais-peinture-et-sculpture-difficile",
+  "title": "Peinture et sculpture : difficile",
+  "emoji": "🎨",
+  "topic": "Peinture et sculpture",
+  "difficulty": "hard",
+  "lang": "fr",
+  "updated": 1797444396826,
+  "questions": [
+   {
+    "q": "Qui a peint « Un enterrement à Ornans » ?",
+    "a": [
+     "Camille Corot",
+     "Honoré Daumier",
+     "Gustave Courbet",
+     "Jean-François Millet"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Qui a peint « Le Jardin des délices » ?",
+    "a": [
+     "Pieter Brueghel l’Ancien",
+     "Jérôme Bosch",
+     "Hans Memling",
+     "Jan van Eyck"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Quel sculpteur a réalisé « L’Extase de sainte Thérèse » à Rome ?",
+    "a": [
+     "Benvenuto Cellini",
+     "Antonio Canova",
+     "Donatello",
+     "Le Bernin"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Qui a peint « Carré blanc sur fond blanc » en 1918 ?",
+    "a": [
+     "Vassily Kandinsky",
+     "El Lissitzky",
+     "Kasimir Malevitch",
+     "Piet Mondrian"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Quel peintre français du XVIIIe siècle a réalisé la nature morte « La Raie » ?",
+    "a": [
+     "Jean-Honoré Fragonard",
+     "Jean Siméon Chardin",
+     "Antoine Watteau",
+     "François Boucher"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Quel groupe réunissait Paul Sérusier, Maurice Denis et Pierre Bonnard ?",
+    "a": [
+     "Les Fauves",
+     "Die Brücke",
+     "L’école de Barbizon",
+     "Les Nabis"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Qui a sculpté « Psyché ranimée par le baiser de l’Amour » ?",
+    "a": [
+     "Bertel Thorvaldsen",
+     "Antonio Canova",
+     "Le Bernin",
+     "Jean-Antoine Houdon"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Qui a peint le retable d’Issenheim, conservé à Colmar ?",
+    "a": [
+     "Matthias Grünewald",
+     "Lucas Cranach l’Ancien",
+     "Hans Holbein le Jeune",
+     "Albrecht Dürer"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Quel peintre a inventé le terme « outrenoir » ?",
+    "a": [
+     "Pierre Soulages",
+     "Nicolas de Staël",
+     "Hans Hartung",
+     "Yves Klein"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Quel sculpteur a vu son « Oiseau dans l’espace » taxé par les douanes américaines ?",
+    "a": [
+     "Jean Arp",
+     "Alberto Giacometti",
+     "Alexander Calder",
+     "Constantin Brancusi"
+    ],
+    "c": 3
+   }
+  ]
+ },
+ {
+  "id": "francais-animaux-facile",
+  "title": "Animaux : facile",
+  "emoji": "🦊",
+  "topic": "Animaux",
+  "difficulty": "easy",
+  "lang": "fr",
+  "updated": 1797444396826,
+  "questions": [
+   {
+    "q": "Quel est le plus grand animal du monde ?",
+    "a": [
+     "La baleine bleue",
+     "L’éléphant d’Afrique",
+     "Le requin-baleine",
+     "La girafe"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Quel est l’animal terrestre le plus rapide à la course ?",
+    "a": [
+     "Le guépard",
+     "Le lion",
+     "Le lévrier",
+     "L’antilope"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Combien de pattes a une araignée ?",
+    "a": [
+     "12",
+     "6",
+     "8",
+     "10"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Comment s’appelle le petit de la vache ?",
+    "a": [
+     "Le veau",
+     "Le poulain",
+     "Le chevreau",
+     "L’agneau"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Que mange surtout le panda géant ?",
+    "a": [
+     "De l’eucalyptus",
+     "Du bambou",
+     "Des noix",
+     "Du poisson"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Quel oiseau d’Antarctique nage très bien mais ne vole pas ?",
+    "a": [
+     "Le pélican",
+     "Le macareux",
+     "Le manchot",
+     "L’albatros"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Comment s’appelle le cri du cheval ?",
+    "a": [
+     "Le braiment",
+     "Le meuglement",
+     "Le bêlement",
+     "Le hennissement"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Quel insecte vit dans une ruche et produit du miel ?",
+    "a": [
+     "La coccinelle",
+     "La fourmi",
+     "La guêpe",
+     "L’abeille"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Dans quel pays vivent les kangourous sauvages ?",
+    "a": [
+     "Le Brésil",
+     "L’Australie",
+     "L’Inde",
+     "L’Afrique du Sud"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Quel animal se transforme en papillon ?",
+    "a": [
+     "La limace",
+     "L’asticot",
+     "Le têtard",
+     "La chenille"
+    ],
+    "c": 3
+   }
+  ]
+ },
+ {
+  "id": "francais-animaux-moyen",
+  "title": "Animaux : moyen",
+  "emoji": "🦊",
+  "topic": "Animaux",
+  "difficulty": "medium",
+  "lang": "fr",
+  "updated": 1797444396827,
+  "questions": [
+   {
+    "q": "Combien de cœurs possède une pieuvre ?",
+    "a": [
+     "3",
+     "2",
+     "5",
+     "1"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Comment s’appelle la femelle du sanglier ?",
+    "a": [
+     "La hase",
+     "La biche",
+     "La truie",
+     "La laie"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Quel est le seul mammifère capable de vraiment voler ?",
+    "a": [
+     "Le phalanger volant",
+     "L’écureuil volant",
+     "La chauve-souris",
+     "Le colugo"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Quel est le plus grand oiseau du monde ?",
+    "a": [
+     "Le casoar",
+     "Le condor des Andes",
+     "L’autruche",
+     "L’émeu"
+    ],
+    "c": 2
+   },
+   {
+    "q": "De quoi se nourrit principalement le koala ?",
+    "a": [
+     "D’insectes",
+     "De feuilles d’eucalyptus",
+     "De racines",
+     "De bambou"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Lequel de ces mammifères pond des œufs ?",
+    "a": [
+     "L’ornithorynque",
+     "Le tatou",
+     "Le pangolin",
+     "Le hérisson"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Comment s’appelle l’abri du lièvre ?",
+    "a": [
+     "La bauge",
+     "Le gîte",
+     "Le terrier",
+     "L’aire"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Chez les hippocampes, qui porte les œufs jusqu’à la naissance ?",
+    "a": [
+     "Le mâle",
+     "La femelle",
+     "Aucun des deux",
+     "Les deux, à tour de rôle"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Lequel de ces animaux glapit ?",
+    "a": [
+     "Le cerf",
+     "Le hibou",
+     "Le sanglier",
+     "Le renard"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Combien de bosses a un dromadaire ?",
+    "a": [
+     "2",
+     "Aucune",
+     "3",
+     "1"
+    ],
+    "c": 3
+   }
+  ]
+ },
+ {
+  "id": "francais-animaux-difficile",
+  "title": "Animaux : difficile",
+  "emoji": "🦊",
+  "topic": "Animaux",
+  "difficulty": "hard",
+  "lang": "fr",
+  "updated": 1797444396827,
+  "questions": [
+   {
+    "q": "Combien de temps dure environ la gestation de l’éléphante d’Afrique ?",
+    "a": [
+     "12 mois",
+     "16 mois",
+     "30 mois",
+     "22 mois"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Quel mammifère vit en colonies souterraines dirigées par une reine ?",
+    "a": [
+     "Le suricate",
+     "Le rat-taupe nu",
+     "Le campagnol",
+     "Le chien de prairie"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Quel est le plus proche parent vivant de l’okapi ?",
+    "a": [
+     "La girafe",
+     "Le cheval",
+     "Le zèbre",
+     "L’antilope"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Quel métal donne sa couleur bleue au sang de la limule ?",
+    "a": [
+     "Le cuivre",
+     "Le fer",
+     "Le zinc",
+     "Le cobalt"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Quel requin peut vivre plus de 250 ans ?",
+    "a": [
+     "Le requin-marteau",
+     "Le requin-tigre",
+     "Le grand requin blanc",
+     "Le requin du Groenland"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Combien de vertèbres cervicales a une girafe ?",
+    "a": [
+     "5",
+     "14",
+     "12",
+     "7"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Lequel de ces primates est venimeux ?",
+    "a": [
+     "Le ouistiti pygmée",
+     "Le tarsier",
+     "Le loris lent",
+     "Le aye-aye"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Comment s’appelle le petit du lièvre ?",
+    "a": [
+     "Le marcassin",
+     "Le faon",
+     "Le levraut",
+     "Le lapereau"
+    ],
+    "c": 2
+   },
+   {
+    "q": "De quel pays l’axolotl est-il originaire ?",
+    "a": [
+     "Le Brésil",
+     "Le Mexique",
+     "Madagascar",
+     "Le Pérou"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Quel surnom donne-t-on au tardigrade ?",
+    "a": [
+     "L’ourson d’eau",
+     "L’araignée d’eau",
+     "Le lion de mer",
+     "La puce d’eau"
+    ],
+    "c": 0
+   }
+  ]
+ },
+ {
+  "id": "francais-histoire-de-france-facile",
+  "title": "Histoire de France : facile",
+  "emoji": "🏰",
+  "topic": "Histoire de France",
+  "difficulty": "easy",
+  "lang": "fr",
+  "updated": 1797444396827,
+  "questions": [
+   {
+    "q": "En quelle année a eu lieu la prise de la Bastille ?",
+    "a": [
+     "1792",
+     "1815",
+     "1804",
+     "1789"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Qui est sacré empereur des Français en 1804 ?",
+    "a": [
+     "Napoléon III",
+     "Napoléon Ier",
+     "Louis XVIII",
+     "Charles X"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Quel roi était surnommé « le Roi-Soleil » ?",
+    "a": [
+     "Louis XVI",
+     "Louis XIV",
+     "Henri IV",
+     "François Ier"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Dans quelle ville Jeanne d’Arc a-t-elle été brûlée ?",
+    "a": [
+     "Rouen",
+     "Reims",
+     "Paris",
+     "Orléans"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Qui a lancé l’appel du 18 juin 1940 ?",
+    "a": [
+     "Philippe Leclerc",
+     "Philippe Pétain",
+     "Charles de Gaulle",
+     "Jean Moulin"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Quel chef gaulois a été vaincu à Alésia ?",
+    "a": [
+     "Vercingétorix",
+     "Brennus",
+     "Ambiorix",
+     "Clovis"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Dans quel château Louis XIV a-t-il installé la cour en 1682 ?",
+    "a": [
+     "Fontainebleau",
+     "Chenonceau",
+     "Chambord",
+     "Versailles"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Quelle reine de France a été guillotinée en 1793 ?",
+    "a": [
+     "Anne d’Autriche",
+     "Marie-Antoinette",
+     "Catherine de Médicis",
+     "Marie Leszczynska"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Dans quelle région les Alliés débarquent-ils le 6 juin 1944 ?",
+    "a": [
+     "La Provence",
+     "La Bretagne",
+     "La Picardie",
+     "La Normandie"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Sous quel président la peine de mort a-t-elle été abolie en 1981 ?",
+    "a": [
+     "Jacques Chirac",
+     "Georges Pompidou",
+     "François Mitterrand",
+     "Valéry Giscard d’Estaing"
+    ],
+    "c": 2
+   }
+  ]
+ },
+ {
+  "id": "francais-histoire-de-france-moyen",
+  "title": "Histoire de France : moyen",
+  "emoji": "🏰",
+  "topic": "Histoire de France",
+  "difficulty": "medium",
+  "lang": "fr",
+  "updated": 1797444396827,
+  "questions": [
+   {
+    "q": "Quel roi a signé l’édit de Nantes en 1598 ?",
+    "a": [
+     "Henri III",
+     "Louis XIII",
+     "François Ier",
+     "Henri IV"
+    ],
+    "c": 3
+   },
+   {
+    "q": "En quelle année François Ier gagne-t-il la bataille de Marignan ?",
+    "a": [
+     "1515",
+     "1415",
+     "1610",
+     "1492"
+    ],
+    "c": 0
+   },
+   {
+    "q": "En quelle année a eu lieu le massacre de la Saint-Barthélemy ?",
+    "a": [
+     "1610",
+     "1598",
+     "1534",
+     "1572"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Quel révolutionnaire est renversé le 9 thermidor an II ?",
+    "a": [
+     "Maximilien de Robespierre",
+     "Mirabeau",
+     "Jean-Paul Marat",
+     "Georges Danton"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Quel roi des Francs a été baptisé à Reims par saint Remi ?",
+    "a": [
+     "Charlemagne",
+     "Clovis",
+     "Dagobert",
+     "Hugues Capet"
+    ],
+    "c": 1
+   },
+   {
+    "q": "De quand date la loi de séparation des Églises et de l’État ?",
+    "a": [
+     "1881",
+     "1936",
+     "1905",
+     "1918"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Quel préfet a transformé Paris sous Napoléon III ?",
+    "a": [
+     "Louis Lépine",
+     "Eugène Poubelle",
+     "Georges Eugène Haussmann",
+     "Claude de Rambuteau"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Quelle ministre a défendu la loi sur l’avortement adoptée en 1975 ?",
+    "a": [
+     "Simone Veil",
+     "Yvette Roudy",
+     "Françoise Giroud",
+     "Édith Cresson"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Qui dirige le gouvernement du Front populaire en 1936 ?",
+    "a": [
+     "Maurice Thorez",
+     "Édouard Daladier",
+     "Jean Jaurès",
+     "Léon Blum"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Quel traité de 1919 met fin à la guerre avec l’Allemagne ?",
+    "a": [
+     "Le traité de Sèvres",
+     "Le traité de Versailles",
+     "Le traité de Trianon",
+     "Le traité de Neuilly"
+    ],
+    "c": 1
+   }
+  ]
+ },
+ {
+  "id": "francais-histoire-de-france-difficile",
+  "title": "Histoire de France : difficile",
+  "emoji": "🏰",
+  "topic": "Histoire de France",
+  "difficulty": "hard",
+  "lang": "fr",
+  "updated": 1797444396827,
+  "questions": [
+   {
+    "q": "Qui est élu roi en 987, fondant la dynastie capétienne ?",
+    "a": [
+     "Hugues Capet",
+     "Robert le Pieux",
+     "Philippe Auguste",
+     "Pépin le Bref"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Quelle bataille Philippe Auguste remporte-t-il en 1214 ?",
+    "a": [
+     "Azincourt",
+     "Taillebourg",
+     "Crécy",
+     "Bouvines"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Qui est le premier président de la IIIe République ?",
+    "a": [
+     "Sadi Carnot",
+     "Patrice de Mac Mahon",
+     "Adolphe Thiers",
+     "Jules Grévy"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Qui a assassiné Henri IV ?",
+    "a": [
+     "Robert-François Damiens",
+     "François Ravaillac",
+     "Georges Cadoudal",
+     "Jacques Clément"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Quelle ordonnance de 1539 impose le français dans les actes officiels ?",
+    "a": [
+     "Blois",
+     "Amboise",
+     "Moulins",
+     "Villers-Cotterêts"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Quel président de la République est assassiné en 1932 ?",
+    "a": [
+     "Félix Faure",
+     "Gaston Doumergue",
+     "Paul Doumer",
+     "Sadi Carnot"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Quel traité partage l’empire carolingien en 843 ?",
+    "a": [
+     "Le traité de Verdun",
+     "Le traité de Brétigny",
+     "Le traité de Meerssen",
+     "Le traité de Troyes"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Quel surintendant des finances Louis XIV fait-il arrêter en 1661 ?",
+    "a": [
+     "Louvois",
+     "Nicolas Fouquet",
+     "Jean-Baptiste Colbert",
+     "Michel Le Tellier"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Où Napoléon débarque-t-il en mars 1815, à son retour de l’île d’Elbe ?",
+    "a": [
+     "Toulon",
+     "Marseille",
+     "Fréjus",
+     "Golfe-Juan"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Qui a préparé le décret d’abolition de l’esclavage de 1848 ?",
+    "a": [
+     "François Guizot",
+     "Victor Schœlcher",
+     "Condorcet",
+     "L’abbé Grégoire"
+    ],
+    "c": 1
+   }
+  ]
+ },
+ {
+  "id": "francais-geographie-facile",
+  "title": "Géographie : facile",
+  "emoji": "🌍",
+  "topic": "Géographie",
+  "difficulty": "easy",
+  "lang": "fr",
+  "updated": 1797444396827,
+  "questions": [
+   {
+    "q": "Quelle est la capitale de l’Allemagne ?",
+    "a": [
+     "Berlin",
+     "Munich",
+     "Hambourg",
+     "Francfort"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Quel est le plus long fleuve de France ?",
+    "a": [
+     "La Seine",
+     "Le Rhône",
+     "La Loire",
+     "La Garonne"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Quel est le plus haut sommet du monde ?",
+    "a": [
+     "Le K2",
+     "L’Everest",
+     "Le Kilimandjaro",
+     "Le mont Blanc"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Sur quel continent se trouve le Kenya ?",
+    "a": [
+     "L’Amérique du Sud",
+     "L’Asie",
+     "L’Océanie",
+     "L’Afrique"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Quelle est la capitale de l’Espagne ?",
+    "a": [
+     "Barcelone",
+     "Séville",
+     "Madrid",
+     "Valence"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Quel fleuve traverse Paris ?",
+    "a": [
+     "La Garonne",
+     "La Loire",
+     "Le Rhin",
+     "La Seine"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Quel pays a la forme d’une botte ?",
+    "a": [
+     "L’Italie",
+     "Le Portugal",
+     "La Norvège",
+     "La Grèce"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Quel est le plus grand désert chaud du monde ?",
+    "a": [
+     "Le désert de Gobi",
+     "Le Sahara",
+     "L’Atacama",
+     "Le Kalahari"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Quel est le plus grand pays du monde par sa superficie ?",
+    "a": [
+     "Les États-Unis",
+     "La Russie",
+     "Le Canada",
+     "La Chine"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Quelles montagnes séparent la France et l’Espagne ?",
+    "a": [
+     "Les Alpes",
+     "Les Vosges",
+     "Le Jura",
+     "Les Pyrénées"
+    ],
+    "c": 3
+   }
+  ]
+ },
+ {
+  "id": "francais-geographie-moyen",
+  "title": "Géographie : moyen",
+  "emoji": "🌍",
+  "topic": "Géographie",
+  "difficulty": "medium",
+  "lang": "fr",
+  "updated": 1797444396827,
+  "questions": [
+   {
+    "q": "Quelle est la capitale de l’Australie ?",
+    "a": [
+     "Perth",
+     "Melbourne",
+     "Canberra",
+     "Sydney"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Quelle est la capitale du Canada ?",
+    "a": [
+     "Ottawa",
+     "Toronto",
+     "Vancouver",
+     "Montréal"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Quel détroit sépare l’Espagne du Maroc ?",
+    "a": [
+     "Le détroit d’Ormuz",
+     "Le détroit de Béring",
+     "Le détroit de Gibraltar",
+     "Le Bosphore"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Quel est le plus grand lac d’Afrique ?",
+    "a": [
+     "Le lac Tanganyika",
+     "Le lac Tchad",
+     "Le lac Malawi",
+     "Le lac Victoria"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Quelle ville s’étend à la fois sur l’Europe et l’Asie ?",
+    "a": [
+     "Le Caire",
+     "Moscou",
+     "Istanbul",
+     "Athènes"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Quelle est la préfecture du Finistère ?",
+    "a": [
+     "Vannes",
+     "Quimper",
+     "Rennes",
+     "Brest"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Dans quel pays se trouve le Kilimandjaro ?",
+    "a": [
+     "Le Kenya",
+     "La Tanzanie",
+     "L’Éthiopie",
+     "L’Ouganda"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Quel est le plus petit État du monde ?",
+    "a": [
+     "Monaco",
+     "Le Vatican",
+     "Nauru",
+     "Saint-Marin"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Quelle est la capitale de la Turquie ?",
+    "a": [
+     "Ankara",
+     "Istanbul",
+     "Izmir",
+     "Antalya"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Quelle mer sépare l’Italie de la Croatie ?",
+    "a": [
+     "La mer Tyrrhénienne",
+     "La mer Noire",
+     "La mer Égée",
+     "La mer Adriatique"
+    ],
+    "c": 3
+   }
+  ]
+ },
+ {
+  "id": "francais-geographie-difficile",
+  "title": "Géographie : difficile",
+  "emoji": "🌍",
+  "topic": "Géographie",
+  "difficulty": "hard",
+  "lang": "fr",
+  "updated": 1797444396827,
+  "questions": [
+   {
+    "q": "Quelle est la capitale du Burkina Faso ?",
+    "a": [
+     "Lomé",
+     "Niamey",
+     "Ouagadougou",
+     "Bamako"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Quelle est la capitale du Kazakhstan ?",
+    "a": [
+     "Tachkent",
+     "Bichkek",
+     "Astana",
+     "Almaty"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Quel est le lac le plus profond du monde ?",
+    "a": [
+     "Le lac Tanganyika",
+     "Le lac Supérieur",
+     "La mer Caspienne",
+     "Le lac Baïkal"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Quel pays est entièrement entouré par l’Afrique du Sud ?",
+    "a": [
+     "L’Eswatini",
+     "Le Lesotho",
+     "Le Botswana",
+     "Le Zimbabwe"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Quelle est la capitale du Bhoutan ?",
+    "a": [
+     "Katmandou",
+     "Dacca",
+     "Malé",
+     "Thimphou"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Quel est le point culminant du Massif central ?",
+    "a": [
+     "Le puy de Sancy",
+     "Le mont Mézenc",
+     "Le plomb du Cantal",
+     "Le puy de Dôme"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Quel est le plus long fleuve d’Europe ?",
+    "a": [
+     "Le Rhin",
+     "La Volga",
+     "Le Danube",
+     "Le Dniepr"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Lequel de ces pays est traversé par l’équateur ?",
+    "a": [
+     "Le Ghana",
+     "Le Nigeria",
+     "Le Gabon",
+     "Le Cameroun"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Quel détroit sépare les deux îles principales de la Nouvelle-Zélande ?",
+    "a": [
+     "Le détroit de Cook",
+     "Le détroit de Magellan",
+     "Le détroit de Bass",
+     "Le détroit de Torres"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Quel archipel français se trouve près de Terre-Neuve ?",
+    "a": [
+     "Saint-Pierre-et-Miquelon",
+     "Saint-Barthélemy",
+     "Les Kerguelen",
+     "Wallis-et-Futuna"
+    ],
+    "c": 0
+   }
+  ]
+ },
+ {
+  "id": "francais-cinema-facile",
+  "title": "Cinéma : facile",
+  "emoji": "🎬",
+  "topic": "Cinéma",
+  "difficulty": "easy",
+  "lang": "fr",
+  "updated": 1797444396827,
+  "questions": [
+   {
+    "q": "Qui a réalisé « Titanic » en 1997 ?",
+    "a": [
+     "James Cameron",
+     "George Lucas",
+     "Steven Spielberg",
+     "Ridley Scott"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Qui joue avec François Cluzet dans « Intouchables » ?",
+    "a": [
+     "Dany Boon",
+     "Jamel Debbouze",
+     "Omar Sy",
+     "Gad Elmaleh"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Quel acteur a créé le personnage de Charlot ?",
+    "a": [
+     "Stan Laurel",
+     "Charlie Chaplin",
+     "Buster Keaton",
+     "Harold Lloyd"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Quels frères ont inventé le Cinématographe ?",
+    "a": [
+     "Les frères Dardenne",
+     "Les frères Coen",
+     "Les frères Lumière",
+     "Les frères Montgolfier"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Quelle actrice joue Amélie Poulain ?",
+    "a": [
+     "Sophie Marceau",
+     "Juliette Binoche",
+     "Marion Cotillard",
+     "Audrey Tautou"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Dans quelle saga trouve-t-on Dark Vador ?",
+    "a": [
+     "Dune",
+     "Matrix",
+     "Star Wars",
+     "Star Trek"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Qui a réalisé « Jurassic Park » ?",
+    "a": [
+     "Steven Spielberg",
+     "James Cameron",
+     "Robert Zemeckis",
+     "Tim Burton"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Quelle récompense est remise chaque année au cinéma français ?",
+    "a": [
+     "Le Goya",
+     "Le César",
+     "Le Molière",
+     "Le Grammy"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Dans quelle ville est remise la Palme d’or ?",
+    "a": [
+     "Berlin",
+     "Cannes",
+     "Venise",
+     "Deauville"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Quel acteur joue le pirate Jack Sparrow ?",
+    "a": [
+     "Brad Pitt",
+     "Orlando Bloom",
+     "Leonardo DiCaprio",
+     "Johnny Depp"
+    ],
+    "c": 3
+   }
+  ]
+ },
+ {
+  "id": "francais-cinema-moyen",
+  "title": "Cinéma : moyen",
+  "emoji": "🎬",
+  "topic": "Cinéma",
+  "difficulty": "medium",
+  "lang": "fr",
+  "updated": 1797444396827,
+  "questions": [
+   {
+    "q": "Quel cinéaste de la Nouvelle Vague a réalisé « À bout de souffle » ?",
+    "a": [
+     "Éric Rohmer",
+     "François Truffaut",
+     "Jean-Luc Godard",
+     "Claude Chabrol"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Qui a réalisé « Les Quatre Cents Coups » ?",
+    "a": [
+     "Alain Resnais",
+     "Jean-Luc Godard",
+     "François Truffaut",
+     "Louis Malle"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Qui a réalisé « Psychose » ?",
+    "a": [
+     "Stanley Kubrick",
+     "Alfred Hitchcock",
+     "Orson Welles",
+     "Billy Wilder"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Qui partage l’affiche de « La Grande Vadrouille » avec Bourvil ?",
+    "a": [
+     "Louis de Funès",
+     "Jean Gabin",
+     "Fernandel",
+     "Lino Ventura"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Quel rôle a valu un Oscar à Marion Cotillard ?",
+    "a": [
+     "Simone Signoret",
+     "Dalida",
+     "Coco Chanel",
+     "Édith Piaf"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Qui a réalisé « Pulp Fiction » ?",
+    "a": [
+     "David Fincher",
+     "Martin Scorsese",
+     "Joel Coen",
+     "Quentin Tarantino"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Qui joue Vito Corleone dans « Le Parrain » (1972) ?",
+    "a": [
+     "James Caan",
+     "Al Pacino",
+     "Robert De Niro",
+     "Marlon Brando"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Qui a réalisé « La Dolce Vita » ?",
+    "a": [
+     "Federico Fellini",
+     "Michelangelo Antonioni",
+     "Luchino Visconti",
+     "Vittorio De Sica"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Quel maître du western spaghetti a réalisé « Le Bon, la Brute et le Truand » ?",
+    "a": [
+     "Sam Peckinpah",
+     "Sergio Corbucci",
+     "Sergio Leone",
+     "John Ford"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Quel film français remporte l’Oscar du meilleur film en 2012 ?",
+    "a": [
+     "Un prophète",
+     "The Artist",
+     "La Môme",
+     "Amour"
+    ],
+    "c": 1
+   }
+  ]
+ },
+ {
+  "id": "francais-cinema-difficile",
+  "title": "Cinéma : difficile",
+  "emoji": "🎬",
+  "topic": "Cinéma",
+  "difficulty": "hard",
+  "lang": "fr",
+  "updated": 1797444396827,
+  "questions": [
+   {
+    "q": "Quel cinéaste de l’expressionnisme allemand a réalisé « Metropolis » ?",
+    "a": [
+     "Robert Wiene",
+     "Fritz Lang",
+     "Georg Wilhelm Pabst",
+     "Friedrich Wilhelm Murnau"
+    ],
+    "c": 1
+   },
+   {
+    "q": "À quel mouvement appartient « Le Voleur de bicyclette » ?",
+    "a": [
+     "Le réalisme poétique",
+     "La Nouvelle Vague",
+     "Le néoréalisme italien",
+     "L’expressionnisme allemand"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Qui a réalisé « Le Cuirassé Potemkine » ?",
+    "a": [
+     "Andreï Tarkovski",
+     "Vsevolod Poudovkine",
+     "Dziga Vertov",
+     "Sergueï Eisenstein"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Quelle réalisatrice est la première à recevoir la Palme d’or, en 1993 ?",
+    "a": [
+     "Sofia Coppola",
+     "Jane Campion",
+     "Julia Ducournau",
+     "Agnès Varda"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Qui a réalisé « La Règle du jeu » en 1939 ?",
+    "a": [
+     "Jean Renoir",
+     "René Clair",
+     "Marcel Carné",
+     "Jean Vigo"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Qui a réalisé « Cléo de 5 à 7 » ?",
+    "a": [
+     "Marguerite Duras",
+     "Claire Denis",
+     "Agnès Varda",
+     "Chantal Akerman"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Qui a lancé le Dogme95 avec Thomas Vinterberg ?",
+    "a": [
+     "Bille August",
+     "Lars von Trier",
+     "Ingmar Bergman",
+     "Aki Kaurismäki"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Qui a écrit le scénario des « Enfants du paradis » ?",
+    "a": [
+     "Jacques Prévert",
+     "Henri Jeanson",
+     "Charles Spaak",
+     "Michel Audiard"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Qui a réalisé « Le Voyage dans la Lune » en 1902 ?",
+    "a": [
+     "Alice Guy",
+     "Louis Feuillade",
+     "Louis Lumière",
+     "Georges Méliès"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Qui a réalisé « Les Sept Samouraïs » ?",
+    "a": [
+     "Akira Kurosawa",
+     "Yasujiro Ozu",
+     "Kenji Mizoguchi",
+     "Masaki Kobayashi"
+    ],
+    "c": 0
+   }
+  ]
+ },
+ {
+  "id": "francais-rock-pop-rap-et-hard-rock-facile",
+  "title": "Rock, pop, rap et hard rock : facile",
+  "emoji": "🎤",
+  "topic": "Rock, pop, rap et hard rock",
+  "difficulty": "easy",
+  "lang": "fr",
+  "updated": 1797444396827,
+  "questions": [
+   {
+    "q": "Qui a sorti l’album « Thriller » en 1982 ?",
+    "a": [
+     "Michael Jackson",
+     "Stevie Wonder",
+     "Prince",
+     "Lionel Richie"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Quel groupe de hard rock joue « Highway to Hell » ?",
+    "a": [
+     "Guns N’ Roses",
+     "Kiss",
+     "Metallica",
+     "AC/DC"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Qui était le chanteur de Queen dans les années 70 et 80 ?",
+    "a": [
+     "Robert Plant",
+     "Mick Jagger",
+     "Freddie Mercury",
+     "David Bowie"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Qui chante « Like a Virgin » ?",
+    "a": [
+     "Kylie Minogue",
+     "Cyndi Lauper",
+     "Madonna",
+     "Whitney Houston"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Quel rappeur interprète « Lose Yourself » ?",
+    "a": [
+     "Eminem",
+     "Jay-Z",
+     "50 Cent",
+     "Snoop Dogg"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Quel groupe marseillais rappe « Je danse le Mia » ?",
+    "a": [
+     "Assassin",
+     "IAM",
+     "Sniper",
+     "Suprême NTM"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Quel groupe a sorti « Smells Like Teen Spirit » ?",
+    "a": [
+     "Nirvana",
+     "Soundgarden",
+     "Radiohead",
+     "Pearl Jam"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Qui chante « Alors on danse » ?",
+    "a": [
+     "Gims",
+     "Stromae",
+     "Orelsan",
+     "Soprano"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Qui chante « Allumer le feu » ?",
+    "a": [
+     "Renaud",
+     "Jacques Dutronc",
+     "Eddy Mitchell",
+     "Johnny Hallyday"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Quel groupe a pour logo une bouche qui tire la langue ?",
+    "a": [
+     "The Who",
+     "Les Beatles",
+     "Aerosmith",
+     "Les Rolling Stones"
+    ],
+    "c": 3
+   }
+  ]
+ },
+ {
+  "id": "francais-rock-pop-rap-et-hard-rock-moyen",
+  "title": "Rock, pop, rap et hard rock : moyen",
+  "emoji": "🎤",
+  "topic": "Rock, pop, rap et hard rock",
+  "difficulty": "medium",
+  "lang": "fr",
+  "updated": 1797444396827,
+  "questions": [
+   {
+    "q": "Quel groupe a sorti l’album « Master of Puppets » ?",
+    "a": [
+     "Metallica",
+     "Megadeth",
+     "Anthrax",
+     "Slayer"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Quels rappeurs forment le duo Suprême NTM ?",
+    "a": [
+     "Akhenaton et Shurik’n",
+     "Bigflo et Oli",
+     "Booba et Ali",
+     "JoeyStarr et Kool Shen"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Qui est le chanteur de U2 ?",
+    "a": [
+     "Sting",
+     "Morrissey",
+     "Chris Martin",
+     "Bono"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Quel groupe britannique a sorti « Wonderwall » ?",
+    "a": [
+     "Pulp",
+     "Blur",
+     "Oasis",
+     "The Verve"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Quel rappeur a sorti « Qui sème le vent récolte le tempo » ?",
+    "a": [
+     "Passi",
+     "MC Solaar",
+     "Akhenaton",
+     "Doc Gynéco"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Quel groupe français a sorti « Antisocial » en 1980 ?",
+    "a": [
+     "Trust",
+     "Noir Désir",
+     "Téléphone",
+     "Indochine"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Quel guitariste de Guns N’ Roses porte un haut-de-forme ?",
+    "a": [
+     "Eddie Van Halen",
+     "Kirk Hammett",
+     "Slash",
+     "Angus Young"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Quel groupe chante « L’Aventurier », sorti en 1982 ?",
+    "a": [
+     "Indochine",
+     "Téléphone",
+     "Taxi Girl",
+     "Starshooter"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Avec quel groupe Ozzy Osbourne chante-t-il « Paranoid » en 1970 ?",
+    "a": [
+     "Uriah Heep",
+     "Black Sabbath",
+     "Deep Purple",
+     "Judas Priest"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Quel rappeur a sorti l’album « To Pimp a Butterfly » ?",
+    "a": [
+     "Kanye West",
+     "Kendrick Lamar",
+     "Drake",
+     "J. Cole"
+    ],
+    "c": 1
+   }
+  ]
+ },
+ {
+  "id": "francais-rock-pop-rap-et-hard-rock-difficile",
+  "title": "Rock, pop, rap et hard rock : difficile",
+  "emoji": "🎤",
+  "topic": "Rock, pop, rap et hard rock",
+  "difficulty": "hard",
+  "lang": "fr",
+  "updated": 1797444396827,
+  "questions": [
+   {
+    "q": "Qui a remplacé Bon Scott au chant d’AC/DC en 1980 ?",
+    "a": [
+     "Axl Rose",
+     "Ronnie James Dio",
+     "Brian Johnson",
+     "Bruce Dickinson"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Quel groupe a sorti « Rapper’s Delight » en 1979 ?",
+    "a": [
+     "Run-DMC",
+     "The Sugarhill Gang",
+     "Grandmaster Flash and the Furious Five",
+     "Public Enemy"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Quel est le premier groupe de rap entré au Rock and Roll Hall of Fame, en 2007 ?",
+    "a": [
+     "Grandmaster Flash and the Furious Five",
+     "Run-DMC",
+     "Public Enemy",
+     "N.W.A"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Qui chante sur le premier album d’Iron Maiden, en 1980 ?",
+    "a": [
+     "Bruce Dickinson",
+     "Paul Di’Anno",
+     "Rob Halford",
+     "Blaze Bayley"
+    ],
+    "c": 1
+   },
+   {
+    "q": "En quelle année IAM sort-il « L’École du micro d’argent » ?",
+    "a": [
+     "1995",
+     "2000",
+     "1993",
+     "1997"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Qui est le batteur principal de « Bleach », premier album de Nirvana ?",
+    "a": [
+     "Matt Cameron",
+     "Jack Irons",
+     "Chad Channing",
+     "Dave Grohl"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Qui a produit l’album « Thriller » avec Michael Jackson ?",
+    "a": [
+     "Teddy Riley",
+     "Quincy Jones",
+     "Phil Spector",
+     "Nile Rodgers"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Quel rappeur français a sorti l’album « Temps mort » en 2002 ?",
+    "a": [
+     "Kery James",
+     "La Fouine",
+     "Booba",
+     "Rohff"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Quel album Radiohead sort-il en 1997 ?",
+    "a": [
+     "OK Computer",
+     "Kid A",
+     "Amnesiac",
+     "The Bends"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Quel groupe de metal a joué à la cérémonie d’ouverture des JO de Paris 2024 ?",
+    "a": [
+     "Lofofora",
+     "Mass Hysteria",
+     "Dagoba",
+     "Gojira"
+    ],
+    "c": 3
+   }
+  ]
+ },
+ {
+  "id": "francais-bd-et-comics-facile",
+  "title": "BD et comics : facile",
+  "emoji": "💥",
+  "topic": "BD et comics",
+  "difficulty": "easy",
+  "lang": "fr",
+  "updated": 1797444396828,
+  "questions": [
+   {
+    "q": "Comment s’appelle le chien de Tintin ?",
+    "a": [
+     "Idéfix",
+     "Milou",
+     "Bill",
+     "Rantanplan"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Quel cow-boy tire plus vite que son ombre ?",
+    "a": [
+     "Blueberry",
+     "Lucky Luke",
+     "Jerry Spring",
+     "Buck Danny"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Dans quoi Obélix est-il tombé quand il était petit ?",
+    "a": [
+     "La Seine",
+     "La soupe",
+     "La potion magique",
+     "La cervoise"
+    ],
+    "c": 2
+   },
+   {
+    "q": "De quelle couleur sont les Schtroumpfs ?",
+    "a": [
+     "Jaunes",
+     "Verts",
+     "Rouges",
+     "Bleus"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Quelle est la véritable identité de Batman ?",
+    "a": [
+     "Bruce Wayne",
+     "Clark Kent",
+     "Peter Parker",
+     "Tony Stark"
+    ],
+    "c": 0
+   },
+   {
+    "q": "De quelle planète vient Superman ?",
+    "a": [
+     "Krypton",
+     "Mars",
+     "Namek",
+     "Tatooine"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Qui a créé Tintin ?",
+    "a": [
+     "André Franquin",
+     "Peyo",
+     "Hergé",
+     "Albert Uderzo"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Quel capitaine barbu est l’ami de Tintin ?",
+    "a": [
+     "Achab",
+     "Nemo",
+     "Crochet",
+     "Haddock"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Quel animal a mordu Peter Parker avant qu’il devienne Spider-Man ?",
+    "a": [
+     "Une araignée",
+     "Une chauve-souris",
+     "Un serpent",
+     "Un scorpion"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Qui a créé Titeuf ?",
+    "a": [
+     "Midam",
+     "Zep",
+     "Jean Roba",
+     "Philippe Geluck"
+    ],
+    "c": 1
+   }
+  ]
+ },
+ {
+  "id": "francais-bd-et-comics-moyen",
+  "title": "BD et comics : moyen",
+  "emoji": "💥",
+  "topic": "BD et comics",
+  "difficulty": "medium",
+  "lang": "fr",
+  "updated": 1797444396828,
+  "questions": [
+   {
+    "q": "Qui a dessiné les premiers albums d’Astérix ?",
+    "a": [
+     "Morris",
+     "Jean-Jacques Sempé",
+     "Jean Tabary",
+     "Albert Uderzo"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Qui a créé Gaston Lagaffe ?",
+    "a": [
+     "Jean Roba",
+     "Morris",
+     "André Franquin",
+     "Peyo"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Qui a créé la série « Le Chat » ?",
+    "a": [
+     "Christian Binet",
+     "Marcel Gotlib",
+     "Philippe Geluck",
+     "Zep"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Dans quel pays imaginaire vit le Marsupilami ?",
+    "a": [
+     "La Palombie",
+     "La Bordurie",
+     "Le San Theodoros",
+     "La Syldavie"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Qui est l’autrice de « Persepolis » ?",
+    "a": [
+     "Pénélope Bagieu",
+     "Catherine Meurisse",
+     "Claire Bretécher",
+     "Marjane Satrapi"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Quel métal recouvre le squelette de Wolverine ?",
+    "a": [
+     "Le vibranium",
+     "Le mithril",
+     "L’adamantium",
+     "Le titane"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Qui a créé Corto Maltese ?",
+    "a": [
+     "Milo Manara",
+     "Hugo Pratt",
+     "Moebius",
+     "Enki Bilal"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Comment s’appellent les quatre frères ennemis de Lucky Luke ?",
+    "a": [
+     "Les Rapetou",
+     "Les Dalton",
+     "Les Clanton",
+     "Les James"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Quelle ville accueille un célèbre festival de bande dessinée depuis 1974 ?",
+    "a": [
+     "Angoulême",
+     "Saint-Malo",
+     "Blois",
+     "Avignon"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Qui est l’auteur du manga « One Piece » ?",
+    "a": [
+     "Eiichiro Oda",
+     "Akira Toriyama",
+     "Naoki Urasawa",
+     "Masashi Kishimoto"
+    ],
+    "c": 0
+   }
+  ]
+ },
+ {
+  "id": "francais-bd-et-comics-difficile",
+  "title": "BD et comics : difficile",
+  "emoji": "💥",
+  "topic": "BD et comics",
+  "difficulty": "hard",
+  "lang": "fr",
+  "updated": 1797444396828,
+  "questions": [
+   {
+    "q": "Qui dessine la série « Blacksad » ?",
+    "a": [
+     "Juan Díaz Canales",
+     "Enrico Marini",
+     "Régis Loisel",
+     "Juanjo Guarnido"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Qui a écrit le scénario de « Watchmen » ?",
+    "a": [
+     "Frank Miller",
+     "Neil Gaiman",
+     "Alan Moore",
+     "Grant Morrison"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Quelle œuvre vaut à son auteur un prix Pulitzer spécial en 1992 ?",
+    "a": [
+     "Persepolis",
+     "Sandman",
+     "Fun Home",
+     "Maus"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Quel dessinateur a créé Blueberry avec Jean-Michel Charlier ?",
+    "a": [
+     "Jean Giraud",
+     "Albert Uderzo",
+     "Jean Graton",
+     "Hermann"
+    ],
+    "c": 0
+   },
+   {
+    "q": "En quelle année Tintin apparaît-il pour la première fois ?",
+    "a": [
+     "1925",
+     "1929",
+     "1940",
+     "1934"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Dans quel journal Astérix apparaît-il en 1959 ?",
+    "a": [
+     "Pilote",
+     "Spirou",
+     "Tintin",
+     "Pif Gadget"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Qui a dessiné « Valérian et Laureline » ?",
+    "a": [
+     "Jean-Claude Forest",
+     "Jean-Claude Mézières",
+     "Pierre Christin",
+     "Philippe Druillet"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Qui a écrit le scénario de « L’Incal » ?",
+    "a": [
+     "Jean-Pierre Dionnet",
+     "Pierre Christin",
+     "Alejandro Jodorowsky",
+     "Moebius"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Quel est le vrai nom de Peyo ?",
+    "a": [
+     "Maurice Tillieux",
+     "Pierre Culliford",
+     "Maurice De Bevere",
+     "Georges Remi"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Dans quel magazine Superman apparaît-il en 1938 ?",
+    "a": [
+     "Action Comics",
+     "Amazing Fantasy",
+     "Detective Comics",
+     "More Fun Comics"
+    ],
+    "c": 0
+   }
+  ]
+ },
+ {
+  "id": "francais-jeux-sports-et-loisirs-facile",
+  "title": "Jeux, sports et loisirs : facile",
+  "emoji": "🎲",
+  "topic": "Jeux, sports et loisirs",
+  "difficulty": "easy",
+  "lang": "fr",
+  "updated": 1797444396828,
+  "questions": [
+   {
+    "q": "Combien de joueurs une équipe de basket a-t-elle sur le terrain ?",
+    "a": [
+     "5",
+     "11",
+     "7",
+     "6"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Aux échecs, quelle pièce faut-il mettre mat ?",
+    "a": [
+     "La dame",
+     "Le fou",
+     "La tour",
+     "Le roi"
+    ],
+    "c": 3
+   },
+   {
+    "q": "De quelle couleur est le maillot du leader du Tour de France ?",
+    "a": [
+     "Blanc",
+     "Jaune",
+     "Rouge",
+     "Vert"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Tous les combien d’années ont normalement lieu les Jeux olympiques d’été ?",
+    "a": [
+     "4 ans",
+     "5 ans",
+     "3 ans",
+     "2 ans"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Dans quel jeu achète-t-on la rue de la Paix ?",
+    "a": [
+     "Le Cluedo",
+     "Le Mille Bornes",
+     "Le Monopoly",
+     "Le Risk"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Sur quelle surface joue-t-on à Roland-Garros ?",
+    "a": [
+     "La moquette",
+     "La terre battue",
+     "Le gazon",
+     "Le dur"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Combien de cartes compte un jeu classique complet, sans les jokers ?",
+    "a": [
+     "78",
+     "52",
+     "48",
+     "32"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Quel sport pratique Teddy Riner ?",
+    "a": [
+     "L’haltérophilie",
+     "La lutte",
+     "La boxe",
+     "Le judo"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Quel plombier moustachu est la mascotte de Nintendo ?",
+    "a": [
+     "Link",
+     "Wario",
+     "Mario",
+     "Donkey Kong"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Quel pays a gagné la Coupe du monde de football en 1998 ?",
+    "a": [
+     "L’Allemagne",
+     "Le Brésil",
+     "La France",
+     "L’Italie"
+    ],
+    "c": 2
+   }
+  ]
+ },
+ {
+  "id": "francais-jeux-sports-et-loisirs-moyen",
+  "title": "Jeux, sports et loisirs : moyen",
+  "emoji": "🎲",
+  "topic": "Jeux, sports et loisirs",
+  "difficulty": "medium",
+  "lang": "fr",
+  "updated": 1797444396828,
+  "questions": [
+   {
+    "q": "Combien de cases compte un échiquier ?",
+    "a": [
+     "100",
+     "81",
+     "49",
+     "64"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Au rugby à XV, combien de points vaut un essai, sans la transformation ?",
+    "a": [
+     "4",
+     "5",
+     "7",
+     "3"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Combien de trous compte un parcours de golf complet ?",
+    "a": [
+     "9",
+     "21",
+     "18",
+     "12"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Au Scrabble français, combien de points vaut la lettre Z ?",
+    "a": [
+     "12",
+     "5",
+     "8",
+     "10"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Quelle est la distance officielle d’un marathon ?",
+    "a": [
+     "42,195 km",
+     "41,250 km",
+     "43,500 km",
+     "40,500 km"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Quelle ville a accueilli les Jeux olympiques d’été de 2016 ?",
+    "a": [
+     "Rio de Janeiro",
+     "Tokyo",
+     "Pékin",
+     "Londres"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Comment s’appelle la petite boule que l’on vise à la pétanque ?",
+    "a": [
+     "Le cochonnet",
+     "La quille",
+     "Le palet",
+     "Le volant"
+    ],
+    "c": 0
+   },
+   {
+    "q": "De quel pays le judo est-il originaire ?",
+    "a": [
+     "La Thaïlande",
+     "Le Japon",
+     "La Chine",
+     "La Corée du Sud"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Dans quel jeu de société trouve-t-on le colonel Moutarde ?",
+    "a": [
+     "La Bonne Paye",
+     "Le Trivial Pursuit",
+     "Le Cluedo",
+     "Le Risk"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Combien de fois Rafael Nadal a-t-il gagné Roland-Garros ?",
+    "a": [
+     "12",
+     "10",
+     "14",
+     "16"
+    ],
+    "c": 2
+   }
+  ]
+ },
+ {
+  "id": "francais-jeux-sports-et-loisirs-difficile",
+  "title": "Jeux, sports et loisirs : difficile",
+  "emoji": "🎲",
+  "topic": "Jeux, sports et loisirs",
+  "difficulty": "hard",
+  "lang": "fr",
+  "updated": 1797444396828,
+  "questions": [
+   {
+    "q": "Quelle ville a accueilli les premiers Jeux olympiques modernes, en 1896 ?",
+    "a": [
+     "Saint-Louis",
+     "Paris",
+     "Athènes",
+     "Londres"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Au tarot français, combien y a-t-il d’atouts numérotés ?",
+    "a": [
+     "18",
+     "24",
+     "21",
+     "14"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Quel champion du monde d’échecs a perdu contre Deep Blue en 1997 ?",
+    "a": [
+     "Vladimir Kramnik",
+     "Anatoli Karpov",
+     "Garry Kasparov",
+     "Bobby Fischer"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Qui a créé le jeu vidéo Tetris ?",
+    "a": [
+     "Shigeru Miyamoto",
+     "Alekseï Pajitnov",
+     "Sid Meier",
+     "Toru Iwatani"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Quel Français a remporté le Tour de France en 1985 ?",
+    "a": [
+     "Bernard Thévenet",
+     "Bernard Hinault",
+     "Jacques Anquetil",
+     "Laurent Fignon"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Qui a marqué 13 buts lors de la Coupe du monde de football 1958 ?",
+    "a": [
+     "Just Fontaine",
+     "Roger Piantoni",
+     "Raymond Kopa",
+     "Pelé"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Combien d’intersections compte un plateau de go classique ?",
+    "a": [
+     "400",
+     "361",
+     "324",
+     "256"
+    ],
+    "c": 1
+   },
+   {
+    "q": "À quelle hauteur Renaud Lavillenie bat-il le record du monde de la perche en 2014 ?",
+    "a": [
+     "6,10 m",
+     "6,05 m",
+     "6,20 m",
+     "6,16 m"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Qui a inventé le basket-ball en 1891 ?",
+    "a": [
+     "James Naismith",
+     "William G. Morgan",
+     "Walter Camp",
+     "Abner Doubleday"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Qui a créé le jeu de société « Catan » ?",
+    "a": [
+     "Reiner Knizia",
+     "Alan R. Moon",
+     "Uwe Rosenberg",
+     "Klaus Teuber"
+    ],
+    "c": 3
+   }
+  ]
+ },
+ {
+  "id": "francais-espace-facile",
+  "title": "Espace : facile",
+  "emoji": "🚀",
+  "topic": "Espace",
+  "difficulty": "easy",
+  "lang": "fr",
+  "updated": 1797444396828,
+  "questions": [
+   {
+    "q": "Quelle planète est la plus proche du Soleil ?",
+    "a": [
+     "Vénus",
+     "La Terre",
+     "Mercure",
+     "Mars"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Qui a marché le premier sur la Lune ?",
+    "a": [
+     "Buzz Aldrin",
+     "Michael Collins",
+     "Youri Gagarine",
+     "Neil Armstrong"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Quelle planète est célèbre pour ses grands anneaux ?",
+    "a": [
+     "Saturne",
+     "Mercure",
+     "Vénus",
+     "Mars"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Quel est le satellite naturel de la Terre ?",
+    "a": [
+     "La Lune",
+     "Titan",
+     "Phobos",
+     "Callisto"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Combien y a-t-il de planètes dans le Système solaire ?",
+    "a": [
+     "9",
+     "8",
+     "7",
+     "10"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Quelle est la plus grande planète du Système solaire ?",
+    "a": [
+     "La Terre",
+     "Saturne",
+     "Neptune",
+     "Jupiter"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Comment s’appelle notre galaxie ?",
+    "a": [
+     "La Voie lactée",
+     "Le Sombrero",
+     "Le Grand Nuage de Magellan",
+     "Andromède"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Qu’est-ce que le Soleil ?",
+    "a": [
+     "Une comète",
+     "Une étoile",
+     "Un satellite",
+     "Une planète"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Quel astronaute français a séjourné dans l’ISS en 2016 et en 2021 ?",
+    "a": [
+     "Jean-Loup Chrétien",
+     "Patrick Baudry",
+     "Thomas Pesquet",
+     "Jean-François Clervoy"
+    ],
+    "c": 2
+   },
+   {
+    "q": "En combien de temps la Terre fait-elle le tour du Soleil ?",
+    "a": [
+     "Environ 30 jours",
+     "Environ 24 heures",
+     "Environ 100 jours",
+     "Environ 365 jours"
+    ],
+    "c": 3
+   }
+  ]
+ },
+ {
+  "id": "francais-espace-moyen",
+  "title": "Espace : moyen",
+  "emoji": "🚀",
+  "topic": "Espace",
+  "difficulty": "medium",
+  "lang": "fr",
+  "updated": 1797444396828,
+  "questions": [
+   {
+    "q": "Qui est le premier humain à voyager dans l’espace ?",
+    "a": [
+     "Youri Gagarine",
+     "Alan Shepard",
+     "John Glenn",
+     "Guerman Titov"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Quel est le premier satellite artificiel, lancé en 1957 ?",
+    "a": [
+     "Vostok 1",
+     "Spoutnik 1",
+     "Explorer 1",
+     "Telstar 1"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Sur quelle planète se trouve le volcan Olympus Mons ?",
+    "a": [
+     "Mercure",
+     "La Terre",
+     "Vénus",
+     "Mars"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Combien de temps met environ la lumière du Soleil pour atteindre la Terre ?",
+    "a": [
+     "8 minutes",
+     "1 heure",
+     "8 secondes",
+     "1 jour"
+    ],
+    "c": 0
+   },
+   {
+    "q": "En quelle année Pluton perd-elle son statut de planète ?",
+    "a": [
+     "2012",
+     "1999",
+     "2006",
+     "2015"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Quelle est la planète la plus chaude du Système solaire ?",
+    "a": [
+     "Jupiter",
+     "Mercure",
+     "Vénus",
+     "Mars"
+    ],
+    "c": 2
+   },
+   {
+    "q": "D’où décollent les fusées Ariane ?",
+    "a": [
+     "Kourou",
+     "Baïkonour",
+     "Cap Canaveral",
+     "Toulouse"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Quel télescope spatial a été lancé en décembre 2021 ?",
+    "a": [
+     "Spitzer",
+     "Hubble",
+     "James Webb",
+     "Kepler"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Quel animal était Laïka, envoyée dans l’espace en 1957 ?",
+    "a": [
+     "Une chatte",
+     "Une chienne",
+     "Une souris",
+     "Une guenon"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Qui est la première femme à être allée dans l’espace ?",
+    "a": [
+     "Claudie Haigneré",
+     "Svetlana Savitskaïa",
+     "Sally Ride",
+     "Valentina Terechkova"
+    ],
+    "c": 3
+   }
+  ]
+ },
+ {
+  "id": "francais-espace-difficile",
+  "title": "Espace : difficile",
+  "emoji": "🚀",
+  "topic": "Espace",
+  "difficulty": "hard",
+  "lang": "fr",
+  "updated": 1797444396828,
+  "questions": [
+   {
+    "q": "Quelle est la plus grande lune du Système solaire ?",
+    "a": [
+     "Triton",
+     "Titan",
+     "Callisto",
+     "Ganymède"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Quelle étoile est la plus proche du Soleil ?",
+    "a": [
+     "Sirius",
+     "L’étoile de Barnard",
+     "Proxima du Centaure",
+     "Alpha du Centaure A"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Quelle sonde s’est posée sur Titan en 2005 ?",
+    "a": [
+     "Cassini",
+     "Galileo",
+     "Huygens",
+     "Philae"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Quelle comète la sonde Rosetta a-t-elle étudiée ?",
+    "a": [
+     "Hale-Bopp",
+     "67P/Tchourioumov-Guérassimenko",
+     "Tempel 1",
+     "La comète de Halley"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Qui a découvert Uranus en 1781 ?",
+    "a": [
+     "Jean-Dominique Cassini",
+     "William Herschel",
+     "Johann Galle",
+     "Christiaan Huygens"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Quel Français a prédit par le calcul la position de Neptune ?",
+    "a": [
+     "Pierre-Simon de Laplace",
+     "François Arago",
+     "Charles Messier",
+     "Urbain Le Verrier"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Quelle planète met plus de temps à tourner sur elle-même qu’à faire le tour du Soleil ?",
+    "a": [
+     "Mars",
+     "Neptune",
+     "Vénus",
+     "Saturne"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Qui est le premier Français à être allé dans l’espace, en 1982 ?",
+    "a": [
+     "Patrick Baudry",
+     "Jean-Loup Chrétien",
+     "Jean-François Clervoy",
+     "Michel Tognini"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Quelle est la dernière mission à avoir posé des astronautes sur la Lune, en 1972 ?",
+    "a": [
+     "Apollo 17",
+     "Apollo 15",
+     "Apollo 16",
+     "Apollo 13"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Quelle ceinture de petits corps glacés se trouve au-delà de Neptune ?",
+    "a": [
+     "La ceinture de Kuiper",
+     "La ceinture d’astéroïdes principale",
+     "La ceinture d’Orion",
+     "La ceinture de Van Allen"
+    ],
+    "c": 0
+   }
+  ]
+ },
+ {
+  "id": "francais-annees-60-70-facile",
+  "title": "Années 60-70 : facile",
+  "emoji": "🎵",
+  "topic": "Musique des années 60 et 70",
+  "difficulty": "easy",
+  "lang": "fr",
+  "updated": 1797444086900,
+  "questions": [
+   {
+    "q": "Quel groupe britannique a sorti « Hey Jude » en 1968 ?",
+    "a": [
+     "Les Rolling Stones",
+     "Les Beatles",
+     "The Who",
+     "The Kinks"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Qui chante « Non, je ne regrette rien », sortie en 1960 ?",
+    "a": [
+     "Dalida",
+     "Barbara",
+     "Juliette Gréco",
+     "Édith Piaf"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Quel groupe suédois remporte l’Eurovision en 1974 avec « Waterloo » ?",
+    "a": [
+     "ABBA",
+     "Roxette",
+     "Europe",
+     "Ace of Base"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Quel chanteur a fait de « La Bohème » un immense succès en 1965 ?",
+    "a": [
+     "Jacques Brel",
+     "Gilbert Bécaud",
+     "Charles Aznavour",
+     "Yves Montand"
+    ],
+    "c": 2
+   },
+   {
+    "q": "De quel instrument Jimi Hendrix était-il un virtuose ?",
+    "a": [
+     "La batterie",
+     "Le piano",
+     "Le saxophone",
+     "La guitare"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Quel groupe sort « Bohemian Rhapsody » en 1975 ?",
+    "a": [
+     "Genesis",
+     "Queen",
+     "Deep Purple",
+     "Supertramp"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Qui chante « Comme d’habitude », devenue « My Way » en anglais ?",
+    "a": [
+     "Johnny Hallyday",
+     "Joe Dassin",
+     "Claude François",
+     "Michel Sardou"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Quel chanteur américain était surnommé « le King » ?",
+    "a": [
+     "Elvis Presley",
+     "Chuck Berry",
+     "Frank Sinatra",
+     "Johnny Cash"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Quel célèbre festival a lieu en août 1969 dans l’État de New York ?",
+    "a": [
+     "Coachella",
+     "Glastonbury",
+     "Woodstock",
+     "Lollapalooza"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Quel groupe chante « Stayin’ Alive » dans « La Fièvre du samedi soir » ?",
+    "a": [
+     "Les Jackson 5",
+     "Les Bee Gees",
+     "Boney M.",
+     "Village People"
+    ],
+    "c": 1
+   }
+  ]
+ },
+ {
+  "id": "francais-annees-60-70-moyen",
+  "title": "Années 60-70 : moyen",
+  "emoji": "🎶",
+  "topic": "Musique des années 60 et 70",
+  "difficulty": "medium",
+  "lang": "fr",
+  "updated": 1797444086900,
+  "questions": [
+   {
+    "q": "Quel album de Pink Floyd, sorti en 1973, montre un prisme sur sa pochette ?",
+    "a": [
+     "Wish You Were Here",
+     "Animals",
+     "The Dark Side of the Moon",
+     "Meddle"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Avec qui Serge Gainsbourg chante-t-il la version de « Je t’aime… moi non plus » sortie en 1969 ?",
+    "a": [
+     "Jane Birkin",
+     "Françoise Hardy",
+     "France Gall",
+     "Catherine Deneuve"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Quel pays France Gall représente-t-elle quand elle gagne l’Eurovision en 1965 ?",
+    "a": [
+     "La France",
+     "La Belgique",
+     "Monaco",
+     "Le Luxembourg"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Quel personnage donne son nom à un album de David Bowie paru en 1972 ?",
+    "a": [
+     "Aladdin Sane",
+     "Ziggy Stardust",
+     "Le Thin White Duke",
+     "Halloween Jack"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Quel album de Fleetwood Mac, sorti en 1977, contient « Go Your Own Way » ?",
+    "a": [
+     "Rumours",
+     "Tusk",
+     "Mirage",
+     "Tango in the Night"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Qui était le batteur de Led Zeppelin ?",
+    "a": [
+     "Keith Moon",
+     "Ginger Baker",
+     "John Bonham",
+     "Charlie Watts"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Qui a composé l’opéra rock « Starmania », écrit avec Luc Plamondon ?",
+    "a": [
+     "Michel Polnareff",
+     "Julien Clerc",
+     "Véronique Sanson",
+     "Michel Berger"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Qui a écrit et enregistré « Respect » en 1965, avant Aretha Franklin ?",
+    "a": [
+     "Sam Cooke",
+     "Otis Redding",
+     "Marvin Gaye",
+     "Wilson Pickett"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Quel groupe sort l’album « Hotel California » en 1976 ?",
+    "a": [
+     "Eagles",
+     "The Doobie Brothers",
+     "America",
+     "Creedence Clearwater Revival"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Qui chante « Les Mots bleus », sortie en 1974 ?",
+    "a": [
+     "Gérard Lenorman",
+     "Julien Clerc",
+     "Michel Delpech",
+     "Christophe"
+    ],
+    "c": 3
+   }
+  ]
+ },
+ {
+  "id": "francais-annees-60-70-difficile",
+  "title": "Années 60-70 : difficile",
+  "emoji": "🎸",
+  "topic": "Musique des années 60 et 70",
+  "difficulty": "hard",
+  "lang": "fr",
+  "updated": 1797444086899,
+  "questions": [
+   {
+    "q": "Qui a signé les arrangements d’« Histoire de Melody Nelson » de Serge Gainsbourg (1971) ?",
+    "a": [
+     "Michel Colombier",
+     "Alain Goraguer",
+     "Arthur Greenslade",
+     "Jean-Claude Vannier"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Dans quel château du Val-d’Oise Elton John a-t-il enregistré « Honky Château » (1972) ?",
+    "a": [
+     "Le château d’Auvers",
+     "Le château d’Hérouville",
+     "Le château d’Écouen",
+     "Le château de La Roche-Guyon"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Qui joue de l’orgue Hammond sur « Like a Rolling Stone » de Bob Dylan (1965) ?",
+    "a": [
+     "Billy Preston",
+     "Garth Hudson",
+     "Al Kooper",
+     "Mike Bloomfield"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Quel artiste est monté le premier sur scène à Woodstock, en 1969 ?",
+    "a": [
+     "Richie Havens",
+     "Joan Baez",
+     "Country Joe McDonald",
+     "Melanie"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Quel ancien batteur de Soft Machine publie l’album « Rock Bottom » en 1974 ?",
+    "a": [
+     "Bill Bruford",
+     "Nick Mason",
+     "Robert Wyatt",
+     "Phil Collins"
+    ],
+    "c": 2
+   },
+   {
+    "q": "Qui chante la version originale de « Tainted Love », sortie en 1965 ?",
+    "a": [
+     "Fontella Bass",
+     "Dusty Springfield",
+     "Martha Reeves",
+     "Gloria Jones"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Dans quelle langue imaginaire chante le groupe français Magma ?",
+    "a": [
+     "Le kobaïen",
+     "Le volapük",
+     "Le klingon",
+     "Le quenya"
+    ],
+    "c": 0
+   },
+   {
+    "q": "Qui a composé « Popcorn » en 1969, avant le tube de Hot Butter en 1972 ?",
+    "a": [
+     "Jean-Jacques Perrey",
+     "Gershon Kingsley",
+     "Giorgio Moroder",
+     "Wendy Carlos"
+    ],
+    "c": 1
+   },
+   {
+    "q": "Quelle chanteuse improvise la voix de « The Great Gig in the Sky » de Pink Floyd (1973) ?",
+    "a": [
+     "Merry Clayton",
+     "Doris Troy",
+     "P. P. Arnold",
+     "Clare Torry"
+    ],
+    "c": 3
+   },
+   {
+    "q": "Quel groupe, avec Vangelis et Demis Roussos, publie l’album « 666 » en 1972 ?",
+    "a": [
+     "Aphrodite’s Child",
+     "Ekseption",
+     "Les Variations",
+     "Ange"
+    ],
+    "c": 0
+   }
+  ]
+ }
+]

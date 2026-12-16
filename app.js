@@ -11,13 +11,22 @@ import * as host from './host.js';
 import * as player from './player.js';
 
 let settings = loadSettings();
+const codeFromUrl = () => cleanCode(decodeURIComponent(location.hash.slice(1)));
+// A link can ask for a language, like ?lang=fr. It's remembered, as if picked in Settings,
+// unless the link joins a game: then it's the host's language, used for this visit only,
+// and ownLang is what stays saved ('' if this person never had one).
+const linkLang = getLanguage((new URLSearchParams(location.search).get('lang') ?? '').toLowerCase().split('-')[0]);
+let ownLang = linkLang && isFullCode(codeFromUrl()) ? settings.lang : null;
+const save = () => saveSettings(ownLang === null ? settings : { ...settings, lang: ownLang });
+if (linkLang) {
+  settings.lang = linkLang.code;
+  save();
+}
 if (!getLanguage(settings.lang)) settings.lang = guessLanguage().code;
-let quizzes = loadQuizzes(settings.lang);
+let quizzes = loadQuizzes(getLanguage(ownLang ?? settings.lang)?.code ?? guessLanguage().code);
 setSound(settings.sound);
 
-const save = () => saveSettings(settings);
 const hasKey = () => settings.apiKey.startsWith('sk-');
-const codeFromUrl = () => cleanCode(decodeURIComponent(location.hash.slice(1)));
 const TINTS = 6;
 const tintOf = (id) => [...id].reduce((sum, ch) => sum + ch.charCodeAt(0), 0) % TINTS;
 const plural = (key, n) => t(`${key}.${new Intl.PluralRules(settings.lang).select(n) === 'one' ? 'one' : 'other'}`, { n: num(n) });
@@ -42,7 +51,9 @@ $('join-code').addEventListener('input', () => $('join-code').setCustomValidity(
 
 function route() {
   const code = codeFromUrl();
+  const pack = new URLSearchParams(location.search).get('import');
   if (isFullCode(code)) showProfile(code);
+  else if (pack) openPack(pack);
   else showScreen('home');
 }
 addEventListener('hashchange', () => { if ($('play').hidden && $('stage').hidden) route(); });
@@ -96,6 +107,7 @@ function quizMeta(quiz) {
 
 function renderLibrary() {
   $('library-empty').hidden = quizzes.length > 0;
+  $('delete-all').hidden = !quizzes.length;
   const iconButton = (label, emoji, onClick) => {
     const b = h('button', { type: 'button', className: 'icon-btn small', title: label, 'aria-label': label }, h('span', { 'aria-hidden': 'true' }, emoji));
     b.addEventListener('click', onClick);
@@ -151,6 +163,14 @@ async function removeQuiz(quiz) {
   swap(renderLibrary);
 }
 
+$('delete-all').addEventListener('click', async () => {
+  if (!(await confirmAction({ title: plural('deleteAll.title', quizzes.length), text: t('deleteAll.text'), yes: t('library.deleteAll') }))) return;
+  quizzes = [];
+  saveQuizzes(quizzes);
+  // The button goes away with the quizzes, so the heading takes the focus.
+  swap(renderLibrary, () => $('library-title'));
+});
+
 $('import-file').addEventListener('change', async (event) => {
   const file = event.target.files?.[0];
   event.target.value = '';
@@ -168,6 +188,30 @@ $('import-file').addEventListener('change', async (event) => {
   renderLibrary();
   toast(plural('import.done', added));
 });
+
+/**
+ * Open a link like ?import=francais: add the quizzes in packs/francais.json and show
+ * the library. Their ids never change, so opening the link again only adds what's
+ * missing, and keeps any edits.
+ */
+async function openPack(name) {
+  renderLibrary();
+  showScreen('library');
+  let pack;
+  try {
+    if (!/^[a-z0-9-]+$/.test(name)) throw new Error('Bad pack name');
+    const response = await fetch(`packs/${name}.json`);
+    if (!response.ok) throw new Error(`Pack: ${response.status}`);
+    pack = (await response.json()).map(sanitize).filter((quiz) => quiz?.questions.length);
+  } catch { return toast(t('pack.bad')); }
+  const have = new Set(quizzes.map((quiz) => quiz.id));
+  const missing = pack.filter((quiz) => !have.has(quiz.id));
+  if (!missing.length) return;
+  quizzes.unshift(...missing);
+  saveQuizzes(quizzes);
+  renderLibrary();
+  toast(plural('import.done', missing.length));
+}
 
 $('new-blank').addEventListener('click', () => openEditor(sanitize({
   title: '', emoji: '🎯', topic: '', difficulty: settings.difficulty, lang: settings.lang,
@@ -473,7 +517,12 @@ function buildUiLanguagePicker() {
 
 $('ui-lang').addEventListener('change', (event) => {
   settings.lang = event.target.value;
+  ownLang = null;
   save();
+  // Drop the link's language, so a reload doesn't undo this choice.
+  const url = new URL(location.href);
+  url.searchParams.delete('lang');
+  history.replaceState(null, '', url);
   applyLanguage();
 });
 

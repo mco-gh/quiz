@@ -156,7 +156,8 @@ export async function endGame() {
   exit();
 }
 
-const joinUrl = () => `${location.origin}${location.pathname}#${game.code}`;
+// Carries the host's language, so every player's phone matches the big screen.
+const joinUrl = () => `${location.origin}${location.pathname}?lang=${document.documentElement.lang}#${game.code}`;
 const shortUrl = () => `${location.host}${location.pathname}`.replace(/\/$/, '');
 
 function renderJoinInfo() {
