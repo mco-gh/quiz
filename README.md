@@ -45,7 +45,7 @@ The app is an installable web app: `manifest.webmanifest` describes it, and `sw.
 
 ## Connecting through firewalls
 
-Two browsers usually connect directly, with help from a public STUN server. When they can't (mobile data, strict routers, browsers that block local connections), a TURN relay carries the traffic. `ice.js` fetches short-lived relay credentials from `/api/turn`, a Netlify Function in the mco.dev repo that asks Cloudflare for them. If that isn't available, it falls back to STUN only.
+Two browsers usually connect directly, with help from a public STUN server. When they can't (mobile data, strict routers, browsers that block local connections), a TURN relay carries the traffic. `ice.js` fetches the relay's credentials from `/api/turn`, a Netlify Function in the mco.dev repo. The relay is run by [Metered](https://www.metered.ca/). If that isn't available, it falls back to STUN only.
 
 ## License
 
