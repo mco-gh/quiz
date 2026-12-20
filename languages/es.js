@@ -8,6 +8,7 @@ export default {
   strings: {
     'credit': 'Hecho con ❤️ por {link}',
     'nav.apps': 'Todas las apps',
+    'nav.privacy': 'Privacidad',
     'back': 'Atrás',
     'cancel': 'Cancelar',
     'player': 'Jugador',

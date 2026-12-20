@@ -12,6 +12,7 @@ export default {
   strings: {
     'credit': 'Made with ❤️ by {link}',
     'nav.apps': 'All apps',
+    'nav.privacy': 'Privacy',
     'back': 'Back',
     'cancel': 'Cancel',
     'player': 'Player',
