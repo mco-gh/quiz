@@ -193,6 +193,7 @@ export default {
     'p.kickedHelp': 'El presentador te quitó de esta partida.',
 
     'settings': 'Ajustes',
+    'github': 'Código fuente en GitHub',
     'settings.lang': 'Idioma',
     'settings.key': 'Clave API de Anthropic',
     'settings.keyHelp': 'Solo el presentador necesita una clave, para crear quizzes con Claude. Cada quiz cuesta unos céntimos, que se cobran en tu cuenta de Anthropic. La clave se guarda en este navegador y solo se envía a Anthropic.',

@@ -193,6 +193,7 @@ export default {
     'p.kickedHelp': 'Die Spielleitung hat dich aus diesem Spiel entfernt.',
 
     'settings': 'Einstellungen',
+    'github': 'Quellcode auf GitHub',
     'settings.lang': 'Sprache',
     'settings.key': 'Anthropic-API-Schlüssel',
     'settings.keyHelp': 'Nur die Spielleitung braucht einen Schlüssel, um Quizze mit Claude zu erstellen. Jedes Quiz kostet ein paar Cent, die deinem Anthropic-Konto berechnet werden. Der Schlüssel bleibt in diesem Browser und wird nur an Anthropic gesendet.',

@@ -193,6 +193,7 @@ export default {
     'p.kickedHelp': 'L’animateur vous a retiré de cette partie.',
 
     'settings': 'Réglages',
+    'github': 'Code source sur GitHub',
     'settings.lang': 'Langue',
     'settings.key': 'Clé API Anthropic',
     'settings.keyHelp': 'Seul l’animateur a besoin d’une clé, pour créer des quiz avec Claude. Chaque quiz coûte quelques centimes, facturés sur votre compte Anthropic. La clé reste dans ce navigateur et n’est envoyée qu’à Anthropic.',

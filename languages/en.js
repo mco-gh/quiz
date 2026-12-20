@@ -197,6 +197,7 @@ export default {
     'p.kickedHelp': 'The host removed you from this game.',
 
     'settings': 'Settings',
+    'github': 'Source code on GitHub',
     'settings.lang': 'Language',
     'settings.key': 'Anthropic API key',
     'settings.keyHelp': 'Only the host needs a key, to create quizzes with Claude. Each quiz costs a few cents, billed to your Anthropic account. The key is kept in this browser and sent only to Anthropic.',

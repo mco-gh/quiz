@@ -138,6 +138,9 @@ body:has(#stage:not([hidden]), #play:not([hidden])) .floaters { display: none; }
 .icon-btn.small { inline-size: 40px; block-size: 40px; font-size: 1.05rem; }
 .icon-btn .off, .icon-btn[aria-pressed="false"] .on { display: none; }
 .icon-btn[aria-pressed="false"] .off { display: block; }
+a.icon-btn { color: inherit; }
+.icon-btn .gh { fill: currentColor; stroke: none; }
+.top-actions { display: flex; gap: .5rem; }
 
 /* ── Pages ── */
 .page { min-block-size: 100dvh; max-inline-size: 1120px; margin-inline: auto; padding: 20px clamp(16px, 4vw, 40px) 40px; }
