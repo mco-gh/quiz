@@ -26,11 +26,11 @@ The Anthropic SDK is bundled into `vendor/anthropic.js`, so the page never loads
 npm install && npm run build
 ```
 
-This repo is mounted in [mco-gh/mco.dev](https://github.com/mco-gh/mco.dev) as a git submodule at `static/quiz`. After pushing a change here, update the submodule pointer there to publish it:
+This repo is mounted in [mco-gh/mco.dev](https://github.com/mco-gh/mco.dev) as a git submodule at `apps/quiz`. After pushing a change here, update the submodule pointer there to publish it:
 
 ```bash
 cd mco.dev
-git submodule update --remote static/quiz
+git submodule update --remote apps/quiz
 git commit -am "Update quiz"
 git push
 ```
